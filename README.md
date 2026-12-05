@@ -22,12 +22,12 @@ All lab work is organized into separate lab and task folders to make the reposit
 
 | Lab    | Number of Tasks |  Status   |
 |--------|----------------:|-----------|
-| Lab-01 |         4       | Completed |
-| Lab-02 |         4       | Completed |
-| Lab-03 |         4       | Completed |
-| Lab-04 |         4       | Completed |
-| Lab-05 |         3       | Completed |
-| Lab-06 |         3       | Completed |
+| Lab-01 | 4       | Completed |
+| Lab-02 | 4       | Completed |
+| Lab-03 | 4       | Completed |
+| Lab-04 | 4       | Completed |
+| Lab-05 | 3       | Completed |
+| Lab-06 | 3       | Completed |
 
 ## Repository Organization
 
@@ -48,7 +48,7 @@ Each lab has its own folder containing individual task folders and an Output fol
 
 ## Author
 
-**Muhammad Huzaifa Siddiqui**
+**Muhammad Anees**
 
 GitHub Profile: [MuhammadAnees14](https://github.com/MuhammadAnees14)
 
