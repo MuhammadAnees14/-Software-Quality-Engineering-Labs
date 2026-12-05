@@ -1,0 +1,22 @@
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+import time 
+driver = webdriver.Chrome()
+driver.get("https://demoqa.com/automation-practice-form")
+firstName = driver.find_element(By.ID , "firstName")
+firstName.send_keys("Anees")
+print("First Name: ",firstName.get_attribute("value"))
+lastName = driver.find_element(By.ID , "lastName")
+lastName.send_keys("Awan")
+print("Last Name: ",lastName.get_attribute("value"))
+email = driver.find_element(By.ID , "userEmail")
+email.send_keys("xyz@gmail.com")
+print("E-Mail: ",email.get_attribute("value"))
+gender = driver.find_element(By.ID , "gender-radio-1")
+gender.click()
+print("Gender: ",gender.get_attribute("value"))
+userNumber = driver.find_element(By.ID , "userNumber")
+userNumber.send_keys("03456678832")
+print("Number: ",userNumber.get_attribute("value"))
+time.sleep(10)
+driver.quit()

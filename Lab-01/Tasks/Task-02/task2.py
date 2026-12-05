@@ -1,0 +1,11 @@
+from selenium import webdriver
+driver = webdriver.Chrome()
+driver.get("https://www.youtube.com/")
+driver.get("https://www.pinterest.com/")
+driver.get("https://www.instagram.com/")
+driver.back()
+driver.back()
+print ("Title: ", driver.title)
+driver.forward()
+print ("Title: ", driver.title)
+driver.quit()
